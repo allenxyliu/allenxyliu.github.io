@@ -24,10 +24,6 @@ with Chaoliang Liu, Yu Liu, and Cheng Zhao. 2025.
 Trade Policy Uncertainty and the Labor Share: Evidence from Chinese Manufacturers <br>
 with Yu Liu, Yong Tan, and Cheng Zhao. 2025. 
 
-Outward FDI and Tightening Environmental Regulations: The Case of China <br>
-with Kerui Du, Zonglai Kou, and Yi Luo. 2025. <br>
-Conditional accept at **Economic Inquiry**
-
 [Intellectual Property Judicial Reform, Litigation Bias, and Innovation: An "AI-Court" Approach and Evidence from China](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5076529) <br>
 with Hanming Fang, Zonglai Kou, and Wentian Zhao. 2024. 
 
@@ -62,6 +58,10 @@ with Angus C. Chu, Haichao Fan, Yuichi Furukawa, and Zonglai Kou. <br>
 <h2 style="font-size: 24px; font-weight: 700; font-style: italic; color: #354B58; background-color: #F0F7FA; border-left: 4px solid #45A7C7; padding: 12px 16px; margin-top: 25px; margin-bottom: 28px;">
 Energy and Environmental Economics
 </h2>
+
+[Outward FDI and Tightening Environmental Regulations: The Case of China](https://onlinelibrary.wiley.com/doi/10.1111/ecin.70094) <br>
+with Kerui Du, Zonglai Kou, and Yi Luo. <br>
+**Economic Inquiry**, 2026. <br>
 
 [Going Green in China: Firms’ Responses to Stricter Environmental Regulations](https://onlinelibrary.wiley.com/doi/full/10.1111/caje.12756) <br>
 with Haichao Fan, Joshua Graff Zivin, Zonglai Kou, and Huanhuan Wang. <br>
