@@ -21,8 +21,6 @@ Masters Level
 =====
 Intermediate Microeconomics
 
-Digital Industrial Economics
-
 <br>
 
 Ph.D. Level
