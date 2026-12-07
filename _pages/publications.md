@@ -21,8 +21,8 @@ Coverage: [VoxEU](https://cepr.org/voxeu/columns/why-export-controls-accelerate-
 [The Environmental Costs of Fiscal Distress: Evidence from China](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5096325) <br>
 with Chaoliang Liu, Yu Liu, and Cheng Zhao. 2025. 
 
-Trade Policy Uncertainty and the Labor Share: Evidence from Chinese Manufacturers <br>
-with Yu Liu, Yong Tan, and Cheng Zhao. 2025. 
+<!--* Trade Policy Uncertainty and the Labor Share: Evidence from Chinese Manufacturers <br>
+with Yu Liu, Yong Tan, and Cheng Zhao. 2025.  -->
 
 [Intellectual Property Judicial Reform, Litigation Bias, and Innovation: An "AI-Court" Approach and Evidence from China](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5076529) <br>
 with Hanming Fang, Zonglai Kou, and Wentian Zhao. 2024. 
